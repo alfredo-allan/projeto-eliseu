@@ -1,0 +1,83 @@
+body {
+  font-family: "Sora", sans-serif;
+  background: linear-gradient(180deg, #10131a 0%, #1f2c3d 60%, #384e6b 100%);
+  color: #e4e7ef;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.bg-gradient {
+  background: linear-gradient(90deg, #2a3d5c, #4f6a8d);
+}
+
+.title-gradient {
+  background: linear-gradient(90deg, #f2d47d, #ffe9b3, #fff6dc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.story-image {
+  max-width: 85%;
+  border: 3px solid rgba(255, 255, 255, 0.25);
+  transition: transform 1s ease, box-shadow 0.6s ease;
+}
+
+.story-image:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 40px rgba(255, 230, 180, 0.4);
+}
+
+.footer-gradient {
+  background: linear-gradient(90deg, #1a2436, #2e3b52);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-link {
+  color: #f0f0f0 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffe49a !important;
+}
+
+/* 📱 Ajuste responsivo para imagem em telas pequenas */
+@media (max-width: 768px) {
+  .story-image {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  /* Ajusta também o container principal */
+  main.container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.lead.mt-3.text-light,
+.text-light.fs-5.text-justify,
+.fst-italic.text-light {
+  text-align: left;
+  padding: 10px 10px;
+}
+
+/* 🧭 Header que desaparece ao rolar */
+header {
+  transition: transform 0.4s ease, opacity 0.3s ease;
+  z-index: 1000;
+}
+
+/* Quando escondido */
+.header-hidden {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+/* Ajuste para o conteúdo não ser sobreposto */
+main {
+  padding-top: 100px; /* garante espaçamento em relação ao header fixo */
+}
